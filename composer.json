@@ -1,0 +1,10 @@
+{
+    "name": "user/work8",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "User\\Work8\\": "src/"
+        }
+    },
+    "require": {}
+}
